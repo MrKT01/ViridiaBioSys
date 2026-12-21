@@ -12,7 +12,7 @@ except Exception as _viridia_err:
     viridia_api = None
     print('Aviso: Viridia Core no se cargó:', _viridia_err)
 
-HOST = "127.0.0.1"
+HOST = os.environ.get("HOST", "127.0.0.1")
 PORT = int(os.environ.get("PORT", "8000"))
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, "viridia_datos.json")
