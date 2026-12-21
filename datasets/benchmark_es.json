@@ -1,0 +1,23 @@
+{"descripcion": "Casos con respuesta conocida. Edita o añade casos: expected = nombres canónicos aceptables (null = no debe existir resultado).",
+ "cases": [
+  {"query": "Helianthus annuus", "expected": ["Helianthus annuus"], "type": "scientific"},
+  {"query": "Monstera deliciosa", "expected": ["Monstera deliciosa"], "type": "scientific"},
+  {"query": "Zea mays", "expected": ["Zea mays"], "type": "scientific"},
+  {"query": "Aloe vera", "expected": ["Aloe vera", "Aloe barbadensis"], "type": "scientific"},
+  {"query": "Ocimum basilicum", "expected": ["Ocimum basilicum"], "type": "scientific"},
+  {"query": "papa", "expected": ["Solanum tuberosum"], "type": "common"},
+  {"query": "poroto", "expected": ["Phaseolus vulgaris"], "type": "common"},
+  {"query": "frijol", "expected": ["Phaseolus vulgaris"], "type": "common"},
+  {"query": "maíz", "expected": ["Zea mays"], "type": "common"},
+  {"query": "arroz", "expected": ["Oryza sativa"], "type": "common"},
+  {"query": "tomate", "expected": ["Solanum lycopersicum"], "type": "common"},
+  {"query": "girasol", "expected": ["Helianthus annuus"], "type": "common"},
+  {"query": "albahaca", "expected": ["Ocimum basilicum"], "type": "common"},
+  {"query": "lavanda", "expected": ["Lavandula angustifolia", "Lavandula"], "type": "common"},
+  {"query": "cacao", "expected": ["Theobroma cacao"], "type": "common"},
+  {"query": "quinua", "expected": ["Chenopodium quinoa"], "type": "common"},
+  {"query": "palta", "expected": ["Persea americana"], "type": "common"},
+  {"query": "café", "expected": ["Coffea arabica", "Coffea"], "type": "common"},
+  {"query": "xqzvkwj", "expected": null, "type": "negative"},
+  {"query": "asdfghjkl", "expected": null, "type": "negative"}
+ ]}
